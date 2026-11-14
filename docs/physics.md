@@ -191,3 +191,7 @@ is what red noise and spot crossings produce too. The Periodic class is best pro
 because a coherent peak is hard to fake and the [leave-one-out
 validation](statistics.md#leave-one-out-validation) removes peaks driven by a single
 transit.
+
+Spot crossings ([Oshagh et al. 2013](https://doi.org/10.1051/0004-6361/201321309);
+[Barros et al. 2013](https://doi.org/10.1093/mnras/stt111)) and pulsations can also
+produce apparent TTVs, and the pipeline does not test for them.

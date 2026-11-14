@@ -9,7 +9,7 @@ and a refined fitter re-stacks transits at their individually-fitted times to de
 systems that a linear-ephemeris stack would bias.
 
 - **Catalog scope:** 3,775 TOIs in the filtered catalog (from the 7,890-TOI ExoFOP TOI catalog), of which 3,650 remain after the 125 removals listed in `rejected_TOIs_list.csv`
-- **Version 1.0.2** is the code used for Shporer & Drori, *AutoTTV: Homogeneous Transit Timing of 3,650 TESS TOIs and the Radius Bias of Strict-Period Phase Folding* (submitted to ApJS). [Reproducing the paper](#reproducing-the-paper) lists which parts of that analysis this repository contains. It differs from 1.0.1 only in the leave-one-out test of the scatter criterion, which now refits the linear ephemeris to the remaining transits after each removal, as in the paper's analysis (Leave-one-out validation in [`docs/statistics.md`](docs/statistics.md)). Version 1.0.1 solved the Step-3 ephemeris fits exactly by weighted least squares, which corrected their parameter uncertainties (Step 3 in [`docs/pipeline.md`](docs/pipeline.md)).
+- **Version 1.0.2** is the code used for Shporer & Drori, *AutoTTV: Homogeneous Transit Timing of 3,650 TESS TOIs and the Radius Bias of Strict-Period Phase Folding* (accepted for publication in ApJS, [doi:10.3847/1538-4365/aec1e2](https://doi.org/10.3847/1538-4365/aec1e2)). [Reproducing the paper](#reproducing-the-paper) lists which parts of that analysis this repository contains. It differs from 1.0.1 only in the leave-one-out test of the scatter criterion, which now refits the linear ephemeris to the remaining transits after each removal, as in the paper's analysis (Leave-one-out validation in [`docs/statistics.md`](docs/statistics.md)). Version 1.0.1 solved the Step-3 ephemeris fits exactly by weighted least squares, which corrected their parameter uncertainties (Step 3 in [`docs/pipeline.md`](docs/pipeline.md)).
 
 ---
 
@@ -240,7 +240,8 @@ the code you used (each release is archived on Zenodo, with its own DOI):
   author={Shporer, Avi and Drori, Iddo},
   journal={The Astrophysical Journal Supplement Series},
   year={2026},
-  note={submitted}
+  doi={10.3847/1538-4365/aec1e2},
+  note={accepted}
 }
 ```
 

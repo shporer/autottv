@@ -2232,7 +2232,7 @@ def _bootstrap_worker(args):
 
 
 def _periodogram_frequency_grid(time_epochs):
-    """Frequency grid (1/day) of the O-C periodogram (paper, Section 3.4).
+    """Frequency grid (1/day) of the O-C periodogram (paper, Section 3.5).
 
     Ten frequencies per 1/T_baseline, and at least 200, from 2/T_baseline (two full
     cycles within the baseline) to the Nyquist frequency of the observed transit
@@ -2265,7 +2265,7 @@ def plot_periodogram(oc, epochs, period, output_path, bootstrap_n_iter=100000, o
     # Convert epochs to time
     time_epochs = epochs * period  # days
 
-    # Frequency grid (1/day) of the paper's Section 3.4: ten frequencies per 1/T_baseline (at
+    # Frequency grid (1/day) of the paper's Section 3.5: ten frequencies per 1/T_baseline (at
     # least 200) from 2/T_baseline to 0.5/(P dE), dE the median spacing of the observed epochs.
     # (Before 2026-10 this was 1,000 frequencies from 2/T_baseline to 0.5/P.)
     frequencies = _periodogram_frequency_grid(time_epochs)

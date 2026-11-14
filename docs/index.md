@@ -66,7 +66,9 @@ is a multi-day job on a many-core machine. See [Running the pipeline](running.md
 ## Citation
 
 If you use this code or its data products, please cite the AutoTTV paper (Shporer &
-Drori 2026) and the underlying tooling: TESS (Ricker et al. 2015), `lightkurve`
+Drori 2026, accepted for publication in ApJS,
+[doi:10.3847/1538-4365/aec1e2](https://doi.org/10.3847/1538-4365/aec1e2)) and the
+underlying tooling: TESS (Ricker et al. 2015), `lightkurve`
 (Lightkurve Collaboration 2018), `emcee` (Foreman-Mackey et al. 2013), `batman`
 (Kreidberg 2015), and `astropy` (Astropy Collaboration 2013, 2018).
 
